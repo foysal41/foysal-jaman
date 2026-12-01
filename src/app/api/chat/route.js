@@ -15,7 +15,12 @@ export async function POST(request) {
         },
 
         body: JSON.stringify({
-          model: "poolside/laguna-s-2.1:free",
+          model: "openrouter/free", // or a reliable primary model
+          models: [
+            "meta-llama/llama-3.3-70b-instruct:free",
+            "google/gemma-3-27b-it:free",
+            "mistralai/mistral-small-3.1-24b-instruct:free",
+          ],
 
           messages: [
             {
