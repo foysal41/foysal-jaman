@@ -1,10 +1,10 @@
 
-import Image from "next/image";
 import Hero from "./components/homepage/Hero";
 import About from "./components/homepage/About";
 import Skills from "./components/homepage/Skills";
 
 import ProfessionalTimeline from "./components/homepage/ProfessionalTimeline";
+import VideoSection from "./components/homepage/VideoSection";
 import Projects from "./components/homepage/Projects";
 import ContactCTA from "./components/homepage/ContactCTA";
 import GitHubContributions from "./components/homepage/GithubContributions";
@@ -19,6 +19,7 @@ export default function Home() {
         <Skills></Skills>
         <ProfessionalTimeline></ProfessionalTimeline>
         <GitHubContributions></GitHubContributions>
+        {/* <VideoSection></VideoSection> */}
         <Projects></Projects>
         <ContactCTA></ContactCTA>
 

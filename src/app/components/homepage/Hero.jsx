@@ -8,7 +8,7 @@ import HeroCodeCanvas from "../HeroCodeCanvas";
 
 export default function Hero() {
   return (
-    <section className="relative isolate w-full overflow-hidden bg-white px-4 py-30 md:px-8 lg:px-10 lg:py-50">
+    <section className="relative isolate w-full overflow-hidden bg-white px-4 py-30 md:px-8 lg:px-10 lg:py-40">
       <HeroCodeCanvas></HeroCodeCanvas>
       {/* Hero content */}
       <div className="relative z-10 mx-auto grid w-full max-w-325 items-center gap-12 lg:grid-cols-2">
