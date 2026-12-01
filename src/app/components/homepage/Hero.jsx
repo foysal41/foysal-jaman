@@ -65,8 +65,8 @@ export default function Hero() {
             </Link>
 
             <DownloadFileButton
-              title="Download Resume"
-              url="https://drive.google.com/file/d/17lcAP1ND41ljPSinyz2lnTSBpVfoXsPa/view?usp=sharing"
+              title="View Resume"
+              url="/resume"
             />
           </div>
         </div>
