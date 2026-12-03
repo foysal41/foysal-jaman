@@ -13,7 +13,7 @@ export default function ContactCTA() {
   return (
     <section
       id="contact"
-      className="w-full border-t border-neutral-200 bg-neutral-50 px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
+      className="w-full border-t border-neutral-200 bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
     >
       <div className="mx-auto max-w-4xl text-center">
         {/* Section label */}

@@ -238,7 +238,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="w-full overflow-hidden bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-12"
+      className="w-full overflow-hidden bg-[#f7f7f9] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-12"
     >
       <style jsx global>{`
         .project-reveal {

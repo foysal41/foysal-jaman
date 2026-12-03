@@ -19,7 +19,7 @@ export default function Home() {
         <Skills></Skills>
         <ProfessionalTimeline></ProfessionalTimeline>
         <GitHubContributions></GitHubContributions>
-        {/* <VideoSection></VideoSection> */}
+        <VideoSection></VideoSection>
         <Projects></Projects>
         <ContactCTA></ContactCTA>
 

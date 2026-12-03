@@ -6,23 +6,12 @@ import Image from "next/image";
 
 const videos = [
   {
-    title: "Video Title 1",
-    description: "Short description of what this video covers",
-    thumbnail: "https://img.youtube.com/vi/4G69a4EK-n8/maxresdefault.jpg",
-    link: "https://youtu.be/4G69a4EK-n8",
+    title: "Explain Race Condition (System Design)",
+    description: "In the AI era, writing code is fast but designing systems that survive real-world concurrency is what separates working demos from production-ready backends.",
+    thumbnail: "https://img.youtube.com/vi/2SOtlpu20hU/maxresdefault.jpg",
+    link: "https://youtu.be/2SOtlpu20hU",
   },
-  {
-    title: "Video Title 2",
-    description: "Short description of what this video covers",
-    thumbnail: "https://img.youtube.com/vi/VIDEO_ID_2/maxresdefault.jpg",
-    link: "https://www.youtube.com/watch?v=VIDEO_ID_2",
-  },
-  {
-    title: "Video Title 3",
-    description: "Short description of what this video covers",
-    thumbnail: "https://img.youtube.com/vi/VIDEO_ID_3/maxresdefault.jpg",
-    link: "https://www.youtube.com/watch?v=VIDEO_ID_3",
-  },
+  
 ];
 
 export default function VideoSection() {
@@ -75,7 +64,7 @@ export default function VideoSection() {
 
         <div className="mt-10 text-center">
           <a
-            href="https://www.youtube.com/@yourchannel"
+            href="https://www.youtube.com/channel/UCNdkX3ifVosVSPVPojibsSA"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-6 py-3 text-sm font-medium text-neutral-800 transition-all duration-300 hover:border-neutral-900 hover:bg-neutral-900 hover:text-white"
