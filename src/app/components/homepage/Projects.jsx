@@ -1,103 +1,27 @@
 
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
  ArrowDownRight,
   ArrowUpRight,
   GitBranch,
-  ExternalLink,
+  VideoIcon,
+  FileTextIcon,
+  MonitorIcon,
 } from "lucide-react";
 
-import shoporaImage from "@/app/assets/shopora-hero.png";
-import skillSphereImage from "@/app/assets/skill-sphere-project.png";
-import docAppointImage from "@/app/assets/docAppointMent-project.png";
-import digiToolsImage from "@/app/assets/digiTools-project.png";
+import { frontendProjects } from "@/data/frontendProjects";
+import { backendProjects } from "@/data/backendProjects";
 import SectionHeading from "../ui/SectionHeading";
 
-const projects = [
-  {
-    number: "01",
-    name: "Shopora",
-    category: "AI-powered e-commerce platform",
-    description:
-      "A modern multi-vendor shopping platform featuring product discovery, inventory management, checkout workflows, and AI-powered shopping assistance.",
-    image: shoporaImage,
-    imageAlt: "Shopora e-commerce platform interface",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "AI Integration",
-    ],
-    liveUrl: "https://shopora-ashen.vercel.app/",
-    repositoryUrl: "https://github.com/foysal41/Shopora-client/",
-    imageSide: "left",
-  },
-  {
-    number: "02",
-    name: "SkillSphere",
-    category: "Online learning platform",
-    description:
-      "An interactive learning platform with authentication, course browsing, protected lessons, profile management, and dynamic course discovery.",
-    image: skillSphereImage,
-    imageAlt: "SkillSphere online learning platform",
-    technologies: [
-      "Next.js",
-      "React",
-      "MongoDB",
-      "Better Auth",
-      "Tailwind CSS",
-    ],
-    liveUrl: "https://b13-a8-skill-sphere-theta.vercel.app/",
-    repositoryUrl:
-      "https://github.com/foysal41/B13-A8-Skill-Sphere",
-    imageSide: "right",
-  },
-  {
-    number: "03",
-    name: "Doc Appoint",
-    category: "Healthcare appointment platform",
-    description:
-      "A full-stack healthcare application for discovering doctors, viewing specialties, booking appointments, and managing personalized bookings.",
-    image: docAppointImage,
-    imageAlt: "Doc Appoint doctor appointment booking platform",
-    technologies: [
-      "Next.js",
-      "Express.js",
-      "MongoDB",
-      "JWT",
-      "REST APIs",
-    ],
-    liveUrl: "https://docappoint-murex.vercel.app/",
-    repositoryUrl: "https://github.com/foysal41/docappoint",
-    imageSide: "left",
-  },
-  {
-    number: "04",
-    name: "DigiTools",
-    category: "Digital productivity marketplace",
-    description:
-      "A responsive digital tools marketplace where users can explore productivity tools and interact with a streamlined shopping experience.",
-    image: digiToolsImage,
-    imageAlt: "DigiTools digital productivity marketplace",
-    technologies: [
-      "React.js",
-      "JavaScript",
-      "Tailwind CSS",
-      "DaisyUI",
-      "Vite",
-    ],
-    liveUrl:
-      "https://b13-a6-digi-tools-platform-ten.vercel.app/",
-    repositoryUrl:
-      "https://github.com/foysal41/B13-A6-DigiTools-Platform",
-    imageSide: "right",
-  },
-];
+const iconMap = {
+  video: VideoIcon,
+  file: FileTextIcon,
+  monitor: MonitorIcon,
+};
 
 function ProjectItem({ project, index }) {
   const itemRef = useRef(null);
@@ -229,12 +153,40 @@ function ProjectItem({ project, index }) {
             Repository
           </Link>
         </div>
+
+        {/* Additional Links - Dynamic from data */}
+        {project.additionalLinks && project.additionalLinks.length > 0 && (
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+            {project.additionalLinks.map((link, linkIndex) => {
+              const IconComponent = iconMap[link.icon] || ArrowUpRight;
+              return (
+                link.url && (
+                  <Link
+                    key={linkIndex}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm text-neutral-600 transition-colors hover:text-neutral-900"
+                  >
+                    <IconComponent size={14} className="text-neutral-900" />
+                    {link.label}
+                  </Link>
+                )
+              );
+            })}
+          </div>
+        )}
       </div>
     </article>
   );
 }
 
 export default function Projects() {
+  const [activeTab, setActiveTab] = useState("frontend");
+
+  // Select projects based on active tab
+  const displayProjects = activeTab === "frontend" ? frontendProjects : backendProjects;
+
   return (
     <section
       id="projects"
@@ -271,9 +223,37 @@ export default function Projects() {
           <h2 className=" text-2xl md:text-4xl"> Featured Projects </h2>
         </div>
 
-        {/* Alternating project showcase */}
+        {/* TAB NAVIGATION - Below the title */}
+        <div className="mb-10 flex justify-start">
+          <div className="flex items-center gap-1 rounded-full bg-neutral-100 p-1">
+            <button
+              onClick={() => setActiveTab("frontend")}
+              className={`px-6 py-2 text-sm font-medium rounded-full transition-colors ${
+                activeTab === "frontend"
+                  ? "bg-white text-neutral-900 shadow-md"
+                  : "text-neutral-600 hover:text-neutral-900"
+              }`}
+              aria-current={activeTab === "frontend" ? "page" : undefined}
+            >
+              Front-end
+            </button>
+            <button
+              onClick={() => setActiveTab("backend")}
+              className={`px-6 py-2 text-sm font-medium rounded-full transition-colors ${
+                activeTab === "backend"
+                  ? "bg-white text-neutral-900 shadow-md"
+                  : "text-neutral-600 hover:text-neutral-900"
+              }`}
+              aria-current={activeTab === "backend" ? "page" : undefined}
+            >
+              Back-end
+            </button>
+          </div>
+        </div>
+
+        {/* Alternating project showcase - Limited to 4 projects on homepage */}
         <div className=" ">
-          {projects.map((project, index) => (
+          {displayProjects.slice(0, 4).map((project, index) => (
             <ProjectItem
               key={project.number}
               project={project}
