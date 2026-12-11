@@ -11,6 +11,12 @@ const videos = [
     thumbnail: "https://img.youtube.com/vi/2SOtlpu20hU/maxresdefault.jpg",
     link: "https://youtu.be/2SOtlpu20hU",
   },
+  {
+    title: "Clean Backend System Design",
+    description: "In the AI era, generating code is fast but keeping a growing backend clean, readable, and easy to debug requires solid modular architecture.",
+    thumbnail: "https://img.youtube.com/vi/z_aabs_P9KI/hqdefault.jpg",
+    link: "https://youtu.be/z_aabs_P9KI",
+  },
   
 ];
 
