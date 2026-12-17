@@ -17,6 +17,12 @@ const videos = [
     thumbnail: "https://img.youtube.com/vi/z_aabs_P9KI/hqdefault.jpg",
     link: "https://youtu.be/z_aabs_P9KI",
   },
+  {
+    title: "How My JWT Authentication Actually Works",
+    description: "In this video, I walk through how my JWT authentication workflow is actually structured and how different files and folders connect in practice from environment configuration",
+    thumbnail: "https://img.youtube.com/vi/PjFkZ1J8ad4/hqdefault.jpg",
+    link: "https://youtu.be/PjFkZ1J8ad4",
+  },
   
 ];
 
