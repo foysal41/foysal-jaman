@@ -23,6 +23,12 @@ const videos = [
     thumbnail: "https://img.youtube.com/vi/PjFkZ1J8ad4/hqdefault.jpg",
     link: "https://youtu.be/PjFkZ1J8ad4",
   },
+  {
+    title: "SQL Fundamentals for Backend Developers",
+    description: "Even with modern AI coding tools, strong backend engineering still comes down to understanding how data is stored, filtered, and shaped at the database level.",
+    thumbnail: "https://img.youtube.com/vi/ts0pGs3wltE/hqdefault.jpg",
+    link: "https://youtu.be/ts0pGs3wltE",
+  },
   
 ];
 
