@@ -32,7 +32,7 @@ const videos = [
   {
     title: "Why Developers Must Audit AI Code:",
     description: "In this video, we walk through a createEvent endpoint where AI checked fields like title, date, location, and total_seats, while leaving out required fields.",
-    thumbnail: "https://img.youtube.com/vi/fJzRtQS/hqdefault.jpg",
+    thumbnail: "https://img.youtube.com/vi/fJzRtQS-UW8/hqdefault.jpg",
     link: "https://youtu.be/fJzRtQS-UW8",
   },
   
