@@ -8,6 +8,7 @@ import VideoSection from "./components/homepage/VideoSection";
 import Projects from "./components/homepage/Projects";
 import ContactCTA from "./components/homepage/ContactCTA";
 import GitHubContributions from "./components/homepage/GithubContributions";
+import DailyWorkflow from "./components/homepage/DailyWorkflow";
 
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
         <Skills></Skills>
         <ProfessionalTimeline></ProfessionalTimeline>
         <GitHubContributions></GitHubContributions>
+        <DailyWorkflow></DailyWorkflow>
         <VideoSection></VideoSection>
         <Projects></Projects>
         <ContactCTA></ContactCTA>
