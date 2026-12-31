@@ -31,7 +31,9 @@ const resumeData = {
     ],
     Backend: [
       "Node.js",
+      "Bun",
       "Express.js",
+      "zod",
       "REST APIs",
       "C",
       "C++",
@@ -40,6 +42,7 @@ const resumeData = {
     Database: [
       "MongoDB",
       "PostgreSQL",
+      "drizzle",
       "Prisma ORM",
       "Neon DB",
     ],
