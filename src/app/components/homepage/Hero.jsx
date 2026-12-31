@@ -22,11 +22,10 @@ export default function Hero() {
             </div> 
              &nbsp;Web Developer
           </h1>
-          
 
-          <p className="mt-6 max-w-162 text-md leading-7 text-[#717171] md:text-lg lg:mx-0">
+          <h2 className="mt-6 max-w-162 text-md leading-7 text-[#717171] md:text-lg lg:mx-0">
             I create websites and applications that solve real-world problems. Using React, Next.js, TypeScript, and Node.js, I build modern, user-friendly software with clean interfaces, reliable backend systems, and smooth performance.
-          </p>
+          </h2>
 
           <div className="mt-5">
             <ul className="space-y-1 text-[#717171]">
